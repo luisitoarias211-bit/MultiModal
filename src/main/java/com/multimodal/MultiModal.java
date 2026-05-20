@@ -13,7 +13,6 @@ public class MultiModal {
         Cliente cl = new Cliente();
         
         cl.InfoCliente();
-        cl.InfoViaje();
         cl.verInfo();
     }
 }
